@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-27 21:50",
+  "lastUpdated": "2026-11-28 20:46",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-11-01": [
@@ -144,7 +144,7 @@
         "ship": "ENCHANTMENT OF THE SEAS",
         "arrival": "06:15",
         "departure": "17:00",
-        "passengers": 1950
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -165,14 +165,14 @@
         "ship": "SYMPHONY OF THE SEAS",
         "arrival": "07:15",
         "departure": "17:45",
-        "passengers": 5518
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "MSC SEASCAPE",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 5878
+        "passengers": 0
       }
     ],
     "2026-11-07": [
@@ -264,7 +264,7 @@
         "ship": "INDEPENDENCE OF THE SEAS",
         "arrival": "06:00",
         "departure": "15:30",
-        "passengers": 3858
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -308,7 +308,7 @@
         "ship": "ENCHANTMENT OF THE SEAS",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 1950
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -368,7 +368,7 @@
         "ship": "MSC SEASCAPE",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 5878
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -382,7 +382,7 @@
         "ship": "SYMPHONY OF THE SEAS",
         "arrival": "08:15",
         "departure": "18:45",
-        "passengers": 5518
+        "passengers": 0
       }
     ],
     "2026-11-14": [
@@ -546,7 +546,7 @@
         "ship": "ENCHANTMENT OF THE SEAS",
         "arrival": "06:15",
         "departure": "17:00",
-        "passengers": 1950
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -574,7 +574,7 @@
         "ship": "CARNIVAL LEGEND",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 2134
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
@@ -604,7 +604,7 @@
         "ship": "NORWEGIAN EPIC",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 4070
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -618,14 +618,14 @@
         "ship": "SYMPHONY OF THE SEAS",
         "arrival": "07:15",
         "departure": "17:45",
-        "passengers": 5518
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "MSC SEASCAPE",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 5878
+        "passengers": 0
       }
     ],
     "2026-11-21": [
@@ -863,49 +863,49 @@
         "ship": "SEVEN SEAS SPLENDOR",
         "arrival": "06:30",
         "departure": "16:00",
-        "passengers": 750
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "NORWEGIAN EPIC",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 4070
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "INDEPENDENCE OF THE SEAS",
         "arrival": "07:00",
         "departure": "19:00",
-        "passengers": 3858
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "ENCHANTMENT OF THE SEAS",
         "arrival": "07:15",
         "departure": "18:00",
-        "passengers": 1950
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "MSC SEASCAPE",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 5878
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL LEGEND",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 2134
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "SYMPHONY OF THE SEAS",
         "arrival": "08:15",
         "departure": "18:45",
-        "passengers": 5518
+        "passengers": 0
       }
     ],
     "2026-11-28": [
@@ -1004,7 +1004,7 @@
         "ship": "CARNIVAL LEGEND",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 2134
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -1108,28 +1108,28 @@
         "ship": "ENCHANTMENT OF THE SEAS",
         "arrival": "07:15",
         "departure": "18:00",
-        "passengers": 1950
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "MSC SEASCAPE",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 5878
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "SYMPHONY OF THE SEAS",
         "arrival": "08:15",
         "departure": "19:00",
-        "passengers": 5518
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "NORWEGIAN EPIC",
         "arrival": "09:30",
         "departure": "19:00",
-        "passengers": 4070
+        "passengers": 0
       }
     ],
     "2026-12-05": [
