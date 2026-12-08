@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08 02:48",
+  "lastUpdated": "2026-12-08 23:55",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -48,6 +48,13 @@
     ],
     "2026-12-02": [
       {
+        "terminal": "TERMINAL PUERTA MAYA",
+        "ship": "SUN PRINCESS",
+        "arrival": "06:15",
+        "departure": "17:00",
+        "passengers": 4300
+      },
+      {
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "MSC GRANDIOSA",
         "arrival": "06:30",
@@ -60,13 +67,6 @@
         "arrival": "06:30",
         "departure": "15:45",
         "passengers": 3646
-      },
-      {
-        "terminal": "TERMINAL PUERTA MAYA",
-        "ship": "SUN PRINCESS",
-        "arrival": "06:45",
-        "departure": "17:00",
-        "passengers": 4300
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
@@ -110,7 +110,7 @@
         "ship": "CARNIVAL CELEBRATION",
         "arrival": "07:30",
         "departure": "16:45",
-        "passengers": 5374
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
