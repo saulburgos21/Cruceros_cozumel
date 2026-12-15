@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14 04:08",
+  "lastUpdated": "2026-12-15 10:36",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -302,7 +302,7 @@
         "ship": "CARNIVAL JUBILEE",
         "arrival": "08:30",
         "departure": "18:00",
-        "passengers": 5374
+        "passengers": 0
       }
     ],
     "2026-12-09": [
@@ -402,18 +402,18 @@
         "passengers": 3260
       },
       {
-        "terminal": "TERMINAL SSA MEXICO",
-        "ship": "NORWEGIAN EPIC",
-        "arrival": "06:30",
-        "departure": "17:00",
-        "passengers": 4070
-      },
-      {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL LIBERTY",
         "arrival": "06:30",
         "departure": "16:00",
         "passengers": 2974
+      },
+      {
+        "terminal": "TERMINAL PUERTA MAYA",
+        "ship": "NORWEGIAN EPIC",
+        "arrival": "06:30",
+        "departure": "17:00",
+        "passengers": 4070
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -494,7 +494,14 @@
         "ship": "CARNIVAL JUBILEE",
         "arrival": "08:30",
         "departure": "18:00",
-        "passengers": 5374
+        "passengers": 0
+      },
+      {
+        "terminal": "TERMINAL PUERTA MAYA",
+        "ship": "QUEEN ELIZABETH",
+        "arrival": "17:15",
+        "departure": "18:00",
+        "passengers": 0
       }
     ],
     "2026-12-15": [
@@ -528,13 +535,6 @@
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
-        "ship": "QUEEN ELIZABETH",
-        "arrival": "06:30",
-        "departure": "17:00",
-        "passengers": 0
-      },
-      {
-        "terminal": "TERMINAL PUERTA MAYA",
         "ship": "MARDI GRAS",
         "arrival": "06:30",
         "departure": "16:00",
@@ -546,16 +546,16 @@
         "arrival": "10:30",
         "departure": "19:00",
         "passengers": 2124
-      }
-    ],
-    "2026-12-16": [
+      },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "CELEBRITY SILHOUETTE",
-        "arrival": "06:00",
+        "arrival": "18:00",
         "departure": "16:00",
         "passengers": 2852
-      },
+      }
+    ],
+    "2026-12-16": [
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "SUN PRINCESS",
