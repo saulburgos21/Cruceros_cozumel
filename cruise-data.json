@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16 06:21",
+  "lastUpdated": "2026-12-16 21:32",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -565,17 +565,17 @@
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
-        "ship": "VISTA",
-        "arrival": "06:30",
-        "departure": "17:00",
-        "passengers": 0
-      },
-      {
-        "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "MSC GRANDIOSA",
         "arrival": "06:30",
         "departure": "19:00",
         "passengers": 4880
+      },
+      {
+        "terminal": "TERMINAL PUNTA LANGOSTA",
+        "ship": "VISTA",
+        "arrival": "06:30",
+        "departure": "17:00",
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
