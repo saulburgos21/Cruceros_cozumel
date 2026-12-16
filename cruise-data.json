@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15 10:36",
+  "lastUpdated": "2026-12-16 06:21",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -538,7 +538,7 @@
         "ship": "MARDI GRAS",
         "arrival": "06:30",
         "departure": "16:00",
-        "passengers": 5200
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -546,16 +546,16 @@
         "arrival": "10:30",
         "departure": "19:00",
         "passengers": 2124
-      },
-      {
-        "terminal": "TERMINAL SSA MEXICO",
-        "ship": "CELEBRITY SILHOUETTE",
-        "arrival": "18:00",
-        "departure": "16:00",
-        "passengers": 2852
       }
     ],
     "2026-12-16": [
+      {
+        "terminal": "TERMINAL SSA MEXICO",
+        "ship": "CELEBRITY SILHOUETTE",
+        "arrival": "06:00",
+        "departure": "16:00",
+        "passengers": 2852
+      },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "SUN PRINCESS",
