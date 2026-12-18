@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17 18:13",
+  "lastUpdated": "2026-12-18 17:59",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -406,7 +406,7 @@
         "ship": "CARNIVAL LIBERTY",
         "arrival": "06:30",
         "departure": "16:00",
-        "passengers": 2974
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -612,14 +612,14 @@
         "ship": "CARNIVAL LIBERTY",
         "arrival": "06:30",
         "departure": "16:00",
-        "passengers": 2974
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "CELEBRITY XCEL",
         "arrival": "10:00",
         "departure": "20:00",
-        "passengers": 3260
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
