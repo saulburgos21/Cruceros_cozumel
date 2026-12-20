@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19 17:28",
+  "lastUpdated": "2026-12-20 17:37",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -679,7 +679,7 @@
         "ship": "SEVEN SEAS MARINER",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 700
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -707,7 +707,7 @@
         "ship": "NORWEGIAN SUN",
         "arrival": "10:30",
         "departure": "19:00",
-        "passengers": 1936
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
