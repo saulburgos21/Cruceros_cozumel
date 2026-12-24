@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23 19:28",
+  "lastUpdated": "2026-12-24 19:25",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -311,7 +311,7 @@
         "ship": "LEGEND OF THE SEAS",
         "arrival": "06:00",
         "departure": "17:00",
-        "passengers": 5610
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -332,7 +332,7 @@
         "ship": "MSC WORLD AMERICA",
         "arrival": "08:30",
         "departure": "19:00",
-        "passengers": 5252
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -827,7 +827,7 @@
         "ship": "LEGEND OF THE SEAS",
         "arrival": "06:00",
         "departure": "18:00",
-        "passengers": 5610
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -848,14 +848,14 @@
         "ship": "CARNIVAL VENEZIA",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 4090
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "MSC WORLD AMERICA",
         "arrival": "08:30",
         "departure": "19:00",
-        "passengers": 5252
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -877,7 +877,7 @@
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "CELEBRITY REFLECTION",
         "arrival": "06:30",
-        "departure": "17:00",
+        "departure": "19:45",
         "passengers": 2852
       },
       {
@@ -903,22 +903,22 @@
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
+        "ship": "DISNEY MAGIC",
+        "arrival": "09:15",
+        "departure": "18:15",
+        "passengers": 1754
+      },
+      {
+        "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL PARADISE",
         "arrival": "09:30",
         "departure": "18:00",
         "passengers": 2124
       },
       {
-        "terminal": "TERMINAL PUERTA MAYA",
-        "ship": "DISNEY MAGIC",
-        "arrival": "10:30",
-        "departure": "18:15",
-        "passengers": 1754
-      },
-      {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "CELEBRITY SUMMIT",
-        "arrival": "22:15",
+        "arrival": "19:15",
         "departure": "20:00",
         "passengers": 1950
       }
@@ -1177,6 +1177,94 @@
         "ship": "EURODAM",
         "arrival": "09:30",
         "departure": "21:00",
+        "passengers": 0
+      }
+    ],
+    "2027-01-01": [
+      {
+        "terminal": "TERMINAL PUERTA MAYA",
+        "ship": "AIDADIVA",
+        "arrival": "05:30",
+        "departure": "19:30",
+        "passengers": 0
+      },
+      {
+        "terminal": "TERMINAL PUERTA MAYA",
+        "ship": "CARNIVAL LIBERTY",
+        "arrival": "06:30",
+        "departure": "16:00",
+        "passengers": 0
+      },
+      {
+        "terminal": "TERMINAL SSA MEXICO",
+        "ship": "SYMPHONY OF THE SEAS",
+        "arrival": "07:15",
+        "departure": "17:45",
+        "passengers": 5518
+      },
+      {
+        "terminal": "TERMINAL SSA MEXICO",
+        "ship": "ENCHANTMENT OF THE SEAS",
+        "arrival": "07:15",
+        "departure": "18:00",
+        "passengers": 0
+      },
+      {
+        "terminal": "TERMINAL PUNTA LANGOSTA",
+        "ship": "MSC SEASCAPE",
+        "arrival": "07:30",
+        "departure": "16:00",
+        "passengers": 5878
+      },
+      {
+        "terminal": "TERMINAL PUERTA MAYA",
+        "ship": "NORWEGIAN EPIC",
+        "arrival": "09:30",
+        "departure": "19:00",
+        "passengers": 4070
+      },
+      {
+        "terminal": "TERMINAL PUNTA LANGOSTA",
+        "ship": "CRYSTAL SYMPHONY",
+        "arrival": "10:30",
+        "departure": "18:00",
+        "passengers": 0
+      }
+    ],
+    "2027-01-02": [
+      {
+        "terminal": "TERMINAL SSA MEXICO",
+        "ship": "LIBERTY OF THE SEAS",
+        "arrival": "06:00",
+        "departure": "17:00",
+        "passengers": 3798
+      },
+      {
+        "terminal": "TERMINAL PUERTA MAYA",
+        "ship": "CARNIVAL VALOR",
+        "arrival": "07:30",
+        "departure": "17:00",
+        "passengers": 2968
+      },
+      {
+        "terminal": "TERMINAL PUERTA MAYA",
+        "ship": "CARNIVAL MIRACLE",
+        "arrival": "08:30",
+        "departure": "18:00",
+        "passengers": 2134
+      },
+      {
+        "terminal": "TERMINAL PUNTA LANGOSTA",
+        "ship": "NORWEGIAN GEM",
+        "arrival": "10:00",
+        "departure": "19:30",
+        "passengers": 2382
+      },
+      {
+        "terminal": "TERMINAL SSA MEXICO",
+        "ship": "MSC SEASIDE",
+        "arrival": "10:00",
+        "departure": "19:30",
         "passengers": 0
       }
     ]
