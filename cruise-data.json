@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24 19:25",
+  "lastUpdated": "2026-12-25 19:13",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -36,14 +36,14 @@
         "ship": "CARNIVAL PARADISE",
         "arrival": "09:45",
         "departure": "18:45",
-        "passengers": 2124
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "DISNEY MAGIC",
         "arrival": "10:45",
         "departure": "18:00",
-        "passengers": 1754
+        "passengers": 0
       }
     ],
     "2026-12-02": [
@@ -184,7 +184,7 @@
         "ship": "CARNIVAL PARADISE",
         "arrival": "06:30",
         "departure": "16:00",
-        "passengers": 2124
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -207,7 +207,7 @@
         "ship": "DISNEY MAGIC",
         "arrival": "10:30",
         "departure": "18:15",
-        "passengers": 1754
+        "passengers": 0
       }
     ],
     "2026-12-07": [
@@ -376,7 +376,7 @@
         "ship": "STAR OF THE SEAS",
         "arrival": "07:00",
         "departure": "18:00",
-        "passengers": 5610
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -545,7 +545,7 @@
         "ship": "CARNIVAL PARADISE",
         "arrival": "10:30",
         "departure": "19:00",
-        "passengers": 2124
+        "passengers": 0
       }
     ],
     "2026-12-16": [
@@ -693,7 +693,7 @@
         "ship": "CARNIVAL PARADISE",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 2124
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -714,7 +714,7 @@
         "ship": "DISNEY MAGIC",
         "arrival": "10:45",
         "departure": "18:00",
-        "passengers": 1754
+        "passengers": 0
       }
     ],
     "2026-12-20": [
@@ -878,7 +878,7 @@
         "ship": "CELEBRITY REFLECTION",
         "arrival": "06:30",
         "departure": "19:45",
-        "passengers": 2852
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
@@ -899,21 +899,21 @@
         "ship": "STAR OF THE SEAS",
         "arrival": "07:00",
         "departure": "18:00",
-        "passengers": 5610
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "DISNEY MAGIC",
         "arrival": "09:15",
         "departure": "18:15",
-        "passengers": 1754
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL PARADISE",
         "arrival": "09:30",
         "departure": "18:00",
-        "passengers": 2124
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
@@ -963,13 +963,6 @@
     "2026-12-26": [
       {
         "terminal": "TERMINAL SSA MEXICO",
-        "ship": "EXPLORER OF THE SEAS",
-        "arrival": "06:00",
-        "departure": "17:00",
-        "passengers": 3114
-      },
-      {
-        "terminal": "TERMINAL SSA MEXICO",
         "ship": "MARGARITAVILLE AT SEA ISLANDER",
         "arrival": "07:00",
         "departure": "16:00",
@@ -981,6 +974,13 @@
         "arrival": "07:30",
         "departure": "17:30",
         "passengers": 2382
+      },
+      {
+        "terminal": "TERMINAL SSA MEXICO",
+        "ship": "EXPLORER OF THE SEAS",
+        "arrival": "08:30",
+        "departure": "17:00",
+        "passengers": 3114
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
