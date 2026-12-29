@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28 23:12",
+  "lastUpdated": "2026-12-29 20:38",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -163,7 +163,7 @@
         "ship": "CARNIVAL VALOR",
         "arrival": "05:45",
         "departure": "14:45",
-        "passengers": 2968
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
@@ -191,7 +191,7 @@
         "ship": "CARNIVAL MIRACLE",
         "arrival": "06:45",
         "departure": "15:45",
-        "passengers": 2134
+        "passengers": 0
       }
     ],
     "2026-12-06": [
@@ -223,7 +223,7 @@
         "ship": "NORWEGIAN VIVA",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3100
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -237,7 +237,7 @@
         "ship": "MARINER OF THE SEAS",
         "arrival": "07:15",
         "departure": "16:30",
-        "passengers": 3114
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -325,7 +325,7 @@
         "ship": "CARNIVAL VALOR",
         "arrival": "07:30",
         "departure": "17:00",
-        "passengers": 2968
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -339,7 +339,7 @@
         "ship": "CARNIVAL MIRACLE",
         "arrival": "08:30",
         "departure": "18:00",
-        "passengers": 2134
+        "passengers": 0
       }
     ],
     "2026-12-10": [
@@ -459,28 +459,28 @@
         "ship": "DISNEY TREASURE",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 2500
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "NORWEGIAN VIVA",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3100
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "MARINER OF THE SEAS",
         "arrival": "07:15",
         "departure": "17:00",
-        "passengers": 3114
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL VALOR",
         "arrival": "07:30",
         "departure": "17:00",
-        "passengers": 2968
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -686,7 +686,7 @@
         "ship": "CARNIVAL VALOR",
         "arrival": "07:30",
         "departure": "17:00",
-        "passengers": 2968
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -700,7 +700,7 @@
         "ship": "CARNIVAL MIRACLE",
         "arrival": "08:30",
         "departure": "18:00",
-        "passengers": 2134
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -746,7 +746,7 @@
         "ship": "NORWEGIAN VIVA",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3100
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -774,7 +774,7 @@
         "ship": "MARINER OF THE SEAS",
         "arrival": "07:15",
         "departure": "17:00",
-        "passengers": 3114
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -841,7 +841,7 @@
         "ship": "CARNIVAL VALOR",
         "arrival": "07:30",
         "departure": "17:00",
-        "passengers": 2968
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -862,7 +862,7 @@
         "ship": "CARNIVAL MIRACLE",
         "arrival": "08:30",
         "departure": "18:00",
-        "passengers": 2134
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -1003,42 +1003,42 @@
         "ship": "DISNEY TREASURE",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 2500
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "NORWEGIAN VIVA",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3100
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "NORWEGIAN JOY",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3776
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "MARINER OF THE SEAS",
         "arrival": "07:15",
         "departure": "16:30",
-        "passengers": 3114
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL VALOR",
         "arrival": "07:30",
         "departure": "17:00",
-        "passengers": 2968
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL MIRACLE",
         "arrival": "08:30",
         "departure": "18:00",
-        "passengers": 2134
+        "passengers": 0
       }
     ],
     "2026-12-29": [
@@ -1244,14 +1244,14 @@
         "ship": "CARNIVAL VALOR",
         "arrival": "07:30",
         "departure": "17:00",
-        "passengers": 2968
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL MIRACLE",
         "arrival": "08:30",
         "departure": "18:00",
-        "passengers": 2134
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
