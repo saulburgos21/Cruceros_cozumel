@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29 20:38",
+  "lastUpdated": "2026-12-30 23:39",
   "source": "APIQROO + CruiseTimetables",
   "cruises": {
     "2026-12-01": [
@@ -8,7 +8,7 @@
         "ship": "LIBERTY OF THE SEAS",
         "arrival": "06:00",
         "departure": "17:00",
-        "passengers": 3798
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -22,14 +22,14 @@
         "ship": "NORWEGIAN BREAKAWAY",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3903
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL LEGEND",
         "arrival": "06:45",
         "departure": "15:45",
-        "passengers": 2134
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -52,7 +52,7 @@
         "ship": "SUN PRINCESS",
         "arrival": "06:15",
         "departure": "17:00",
-        "passengers": 4300
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -177,7 +177,7 @@
         "ship": "LIBERTY OF THE SEAS",
         "arrival": "06:00",
         "departure": "17:00",
-        "passengers": 3798
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -281,14 +281,14 @@
         "ship": "NORWEGIAN BREAKAWAY",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3903
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL LEGEND",
         "arrival": "07:30",
         "departure": "18:00",
-        "passengers": 2134
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
@@ -362,7 +362,7 @@
         "ship": "LIBERTY OF THE SEAS",
         "arrival": "06:00",
         "departure": "17:00",
-        "passengers": 3798
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -399,7 +399,7 @@
         "ship": "CELEBRITY BEYOND",
         "arrival": "06:00",
         "departure": "20:00",
-        "passengers": 3260
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -510,14 +510,14 @@
         "ship": "LIBERTY OF THE SEAS",
         "arrival": "06:00",
         "departure": "17:00",
-        "passengers": 3798
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "ADVENTURE OF THE SEAS",
         "arrival": "06:15",
         "departure": "17:00",
-        "passengers": 3114
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -531,7 +531,7 @@
         "ship": "NORWEGIAN BREAKAWAY",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3903
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
@@ -561,7 +561,7 @@
         "ship": "SUN PRINCESS",
         "arrival": "06:15",
         "departure": "17:00",
-        "passengers": 4300
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -672,7 +672,7 @@
         "ship": "LIBERTY OF THE SEAS",
         "arrival": "06:00",
         "departure": "17:00",
-        "passengers": 3798
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
@@ -811,7 +811,7 @@
         "ship": "NORWEGIAN BREAKAWAY",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3903
+        "passengers": 0
       }
     ],
     "2026-12-23": [
@@ -869,7 +869,7 @@
         "ship": "LIBERTY OF THE SEAS",
         "arrival": "17:00",
         "departure": "17:00",
-        "passengers": 3798
+        "passengers": 0
       }
     ],
     "2026-12-24": [
@@ -943,7 +943,7 @@
         "ship": "CARNIVAL LEGEND",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 2134
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
@@ -1047,42 +1047,42 @@
         "ship": "LIBERTY OF THE SEAS",
         "arrival": "06:00",
         "departure": "17:00",
-        "passengers": 3798
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL SSA MEXICO",
         "ship": "CELEBRITY BEYOND",
         "arrival": "06:00",
         "departure": "20:00",
-        "passengers": 3260
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "SUN PRINCESS",
         "arrival": "06:15",
         "departure": "17:00",
-        "passengers": 4300
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUNTA LANGOSTA",
         "ship": "ADVENTURE OF THE SEAS",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3114
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "NORWEGIAN BREAKAWAY",
         "arrival": "06:30",
         "departure": "17:00",
-        "passengers": 3903
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
         "ship": "CARNIVAL LEGEND",
         "arrival": "07:30",
         "departure": "16:00",
-        "passengers": 2134
+        "passengers": 0
       }
     ],
     "2026-12-30": [
@@ -1237,7 +1237,7 @@
         "ship": "LIBERTY OF THE SEAS",
         "arrival": "06:00",
         "departure": "17:00",
-        "passengers": 3798
+        "passengers": 0
       },
       {
         "terminal": "TERMINAL PUERTA MAYA",
